@@ -3791,3 +3791,21 @@ To give a particular job, duty, right, etc. to someone else so that they do it f
 The act of taking something or someone away from somewhere or something.
 
 **Example:** funiture removal. 
+
+## Toss
+
+To throw something carelessly.
+
+**Example:** He glanced at the letter and then tossed it into the bin.
+
+## Bin
+
+A container for waste.
+
+**Example:** a rubbish bin, a litter bin.
+
+## Litter
+
+Small pieces of rubbish that have been left lying on the ground in public places.
+
+**Example:** About two percent of fast-food packaging ends up as litter.
