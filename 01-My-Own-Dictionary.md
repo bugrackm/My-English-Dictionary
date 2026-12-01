@@ -3809,3 +3809,21 @@ A container for waste.
 Small pieces of rubbish that have been left lying on the ground in public places.
 
 **Example:** About two percent of fast-food packaging ends up as litter.
+
+## Tails
+
+The side of a coin that does not have a picture of someone's head on it.
+
+**Example:** If it's tails, you can decide who goes first.
+
+## Heads
+
+The side of a coin that has a picture of someone's head on it.
+
+**Example:** Heads won, so our team got to decide who played first.
+
+## Nimble
+
+Quick and exact either in movement or thoughts.
+
+**Example:** His nimble mind calculated the answer before I could key the numbers into my computer.
