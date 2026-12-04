@@ -3827,3 +3827,39 @@ The side of a coin that has a picture of someone's head on it.
 Quick and exact either in movement or thoughts.
 
 **Example:** His nimble mind calculated the answer before I could key the numbers into my computer.
+
+## Cite
+
+To mention something as proof for a theory or as a reason why something has happened.
+
+**Example:** She cited three reasons why people get into debt
+
+## Conversely
+
+In an opposite way.
+
+**Example:** Poor health is accepted as an attribute of normal ageing. Conversely, youth is depicted as a time of vitality and good health.
+
+**Example:** The staff of any organisation are its best ambassadors or conversely may be its worst.
+
+## Ambassadors
+
+An important official who works in a foreign country representing his or her own country there, and who is officially accepted in this position by that country.
+
+**Example:** The UK's ambassador in Moscow has refused to comment.
+
+**Example:** Late last night, the French ambassador was summoned to the Foreign Office to discuss the crisis. (summon an ambassador somewhere)
+
+## Hasty
+
+Hasty actions are done in a hurry, sometimes without the necessary care or thought.
+
+**Example:** He warned against making hasty decisions.
+
+**Example:** I think perhaps we were a little hasty in judging him. (hasty in)
+
+## Stationary
+
+Not moving, or not changing.
+
+**Example:** The traffic got slower and slower until it was stationary.
