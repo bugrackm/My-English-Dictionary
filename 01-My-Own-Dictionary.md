@@ -2875,6 +2875,12 @@ With a lot of things close together.
 
 **Example:** Mexico City is one of the most densely populated cities in the world (= a lot of people live close together there).
 
+## Dense
+
+Having parts that are close together so that it is difficult to go or see through.
+
+**Example:** The plane crashed in heavy rain and dense fog.(dense fog)
+
 ## Severe 
 
 Causing very great pain, difficulty, worry, damage, etc.; very serious.
@@ -3863,3 +3869,15 @@ Hasty actions are done in a hurry, sometimes without the necessary care or thoug
 Not moving, or not changing.
 
 **Example:** The traffic got slower and slower until it was stationary.
+
+## Deceptive
+
+Making you believe something that is not true.
+
+**Example:** It's deceptive - from the outside the building looks small, but inside it's very big.
+
+## Giggle
+
+To laugh repeatedly in a quiet but uncontrolled way, often at something silly or rude or when you are nervous.
+
+**Example:** Stop that giggling in the back row!
