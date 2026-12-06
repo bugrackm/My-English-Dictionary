@@ -1434,7 +1434,7 @@ The ability to use your knowledge and experience to make good decisions and judg
 
 ## Retrieve(v)
 
-To find and bring back something. 
+To find and bring back something.
 
 **Example:** We taught our dog to retrieve a ball.
 
@@ -3881,3 +3881,99 @@ Making you believe something that is not true.
 To laugh repeatedly in a quiet but uncontrolled way, often at something silly or rude or when you are nervous.
 
 **Example:** Stop that giggling in the back row!
+
+## Coherence
+
+The situation when the parts of something fit together in a natural or reasonable way.
+
+**Example:** There was no coherence between the first and the second half of the film. (coherence between)
+
+## Leverage
+
+The action or advantage of using a lever.
+
+**Example:** Using ropes and wooden poles for leverage, they haul sacks of cement up the track.
+
+## Sack
+
+A large bag made of strong cloth, paper, or plastic, used to store large amounts of something.
+
+**Example:** The corn was stored in large sacks.
+
+## Haul
+
+To pull something heavy slowly and with difficulty.
+
+**Example:** They hauled the boat out of the water.
+
+## Aligned
+
+The same as or similar to something else.
+
+**Example:** Our business model will become more aligned with the needs of our customers.(aligned with)
+
+Supporting or agreeing with another person, organization, or view.
+
+**Example:** He resigned, saying the president should appoint someone who was more aligned with his views. (be aligned with)
+
+## Relevance
+
+The degree to which something is related or useful to what is happening or being talked about.
+
+**Example:** What relevance does that point have to the discussion?
+
+## Enrich
+
+To improve the quality of something by adding something else.
+
+**Example:** My life was greatly enriched by knowing her.
+
+## Bias
+
+The action of supporting or opposing a particular person or thing in an unfair way, because of allowing personal opinions to influence your judgment.
+
+**Example:** Reporters must be impartial and not show political bias.
+
+The fact of preferring a particular subject or thing.
+
+**Example:** She showed a scientific bias at an early age.
+
+## Ode
+
+A poem expressing the writer's thoughts and feelings about a particular person or subject, usually written to that person or subject.
+
+**Example:** It reminded me of A. E. Housman's poem "A Shropshire Lad", an ode to an athlete who dies young.(ode to)
+
+## Co-founder
+
+Someone who establishes an organization together with one or more other people.
+
+**Example:** Andrej Karpathy is a co-founder of OpenAI.
+
+## Coin
+
+To invent a new word or expression, or to use one in a particular way for the first time.
+
+**Example:** He is known for coining the term vibe coding in 2025.
+
+## Abruptly
+
+In a sudden, unexpected, and sometimes unpleasant way.
+
+**Example:** He stood up abruptly and went outside.
+
+## Halt
+
+To stop moving or doing something or stop happening, or to make something or someone stop.
+
+**Example:** "Halt!" called the guard. "You can't go any further without a permit."
+
+**Example:** Production has halted at all of the company's factories because of the pay dispute.
+
+## Cautious
+
+Not acting quickly in order to avoid risks; careful.
+
+**Example:** He's a cautious driver.
+
+**Example:** Auto companies are taking a cautious approach toward introducing electric cars.
