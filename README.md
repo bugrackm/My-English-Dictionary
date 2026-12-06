@@ -11,11 +11,11 @@
 - 🔄 Updated regularly as I encounter new vocabulary
 
 <!-- WORD-COUNT:START -->
-**🔤 Total words: 1196**
+**🔤 Total words: 1199**
 
 | Collection | Words |
 | --- | ---: |
-| [My Own Dictionary](./01-My-Own-Dictionary.md) | 651 |
+| [My Own Dictionary](./01-My-Own-Dictionary.md) | 654 |
 | [TOEFL Vocabulary](./02-TOEFL-Vocabulary.md) | 130 |
 | [Prep School](./03-Prep-School.md) | 362 |
 | [Passage Words](./04-Passage-Words.md) | 53 |
