@@ -3977,3 +3977,9 @@ Not acting quickly in order to avoid risks; careful.
 **Example:** He's a cautious driver.
 
 **Example:** Auto companies are taking a cautious approach toward introducing electric cars.
+
+## Contraption
+
+A device or machine that looks awkward or old-fashioned, especially one that you do not know how to use.
+
+**Example:** What's that strange contraption in the garage ? (strange contraption)
