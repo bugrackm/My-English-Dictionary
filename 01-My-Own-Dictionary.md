@@ -3983,3 +3983,41 @@ Not acting quickly in order to avoid risks; careful.
 A device or machine that looks awkward or old-fashioned, especially one that you do not know how to use.
 
 **Example:** What's that strange contraption in the garage ? (strange contraption)
+
+## Hatch
+
+To (cause an egg to) break in order to allow a young animal to come out.
+
+## Humidity
+
+A measurement of how much water there is in the air.
+
+**Example:** The temperature is almost 80 degrees, and the humidity 35%.
+
+## Breadth
+
+The distance from one side to another.
+
+**Example:** The length of this box is twice its breadth.
+
+The fact of including many different things, features, subjects, or qualities.
+
+**Example:** The breadth of her knowledge is amazing.
+
+## Astonishing
+
+Very surprising.
+
+**Example:** It's astonishing to think that only a few years ago he was a completely unknown actor.
+
+## Predecessor
+
+Someone who had a job or a position before someone else, or something that comes before another thing in time or in a series.
+
+**Example:** My predecessor worked in this job for twelve years.
+
+## Successor
+
+Someone or something that comes after another person or thing.
+
+**Example:** This range of computers is very fast, but their successors will be even faster.
