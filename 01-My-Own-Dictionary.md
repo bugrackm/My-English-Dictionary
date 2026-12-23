@@ -4021,3 +4021,25 @@ Someone who had a job or a position before someone else, or something that comes
 Someone or something that comes after another person or thing.
 
 **Example:** This range of computers is very fast, but their successors will be even faster.
+
+## Parse
+
+To separate a sentence into grammatical parts, such as subject, verb, etc.
+
+**Example:** These days, children aren't taught how to parse a sentence.
+
+To examine or think about something carefully in order to understand it.
+
+**Example:** We parse every moment for clues to why he took his life.
+
+## From Scratch
+
+From the beginning, without using anything that already exists.
+
+**Example:** I built an LLM from Scratch.
+
+## Interrogation
+
+A process of asking someone a lot of questions for a long time in order to get information, sometimes using threats or violence.
+
+**Example:** One by one they were taken for interrogation.
