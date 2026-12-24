@@ -1320,49 +1320,49 @@ To give something to someone as their share of a total amount, to use in a parti
 
 ## Leisure
 
-The time when you are not working or doing other duties. 
+The time when you are not working or doing other duties.
 
 **Example:** Popular leisure activities included reading, going to movies, and talking with friends.(leisure activities)
 
 ## Odd
 
-Strange or unexpected. 
+Strange or unexpected.
 
 **Example:** It must be odd to go back to your home town after forty years away.
 
 ## Landmark
 
-A building or place that is easily recognized, especially one that you can use to judge where you are. 
+A building or place that is easily recognized, especially one that you can use to judge where you are.
 
 **Example:** The Rock of Gibraltar is one of Europe's most famous landmarks.
 
 ## Mug
 
-To attack a person in a public place and steal their money. 
+To attack a person in a public place and steal their money.
 
 **Example:** He was mugged in broad daylight.
 
 ## Witness
 
-A person who sees an event happening, especially a crime or an accident. 
+A person who sees an event happening, especially a crime or an accident.
 
 **Example:** According to (eye) witnesses, the robbery was carried out by two teenage boys.
 
 ## Appealing
 
-Attractive or interesting. 
+Attractive or interesting.
 
 **Example:** He had a nice smile and an appealing personality.
 
 ## Attractive
 
-Causing interest or pleasure. 
+Causing interest or pleasure.
 
 **Example:** Spending twelve hours on a plane isn't a very attractive (= pleasant) prospect.
 
 ## Fraud
 
-The crime of getting money by deceiving people. 
+The crime of getting money by deceiving people.
 
 **Example:** He is fighting extradition to Hong Kong to face trial on fraud charges.(fraud charge)
 
@@ -1585,6 +1585,12 @@ To kill someone as a legal punishment.
 To do or perform something, especially in a planned way. 
 
 **Example:** The whole play was executed with great precision.
+
+## Precision
+
+The qualities of being careful and accurate.
+
+**Example:** Great precision is required to align the mirrors accurately.
 
 ## Decimal
 
@@ -4043,3 +4049,45 @@ From the beginning, without using anything that already exists.
 A process of asking someone a lot of questions for a long time in order to get information, sometimes using threats or violence.
 
 **Example:** One by one they were taken for interrogation.
+
+## Impurity
+
+The fact that a substance is dirty or lower in quality because it is mixed with another substance, or something that causes this.
+
+**Example:** Impurities are removed from the blood by the kidneys.
+
+**Example:** The impurity of the water is a health risk.
+
+## Catastrophically
+
+In a way that is very bad, or causes very great harm.
+
+**Example:** The decision was based on data that has now proved to be catastrophically inaccurate.
+
+**Example:** In many ways, the surgery was a failure and made things catastrophically worse.
+
+## Robust
+
+Strong and unlikely to break or fail.
+
+**Example:** A robust pair of walking boots; robust economy; robust system.
+
+## Ensemble
+
+A group of people or things that form something.
+
+**Example:** The team is blessed with an ensemble of talented players.
+
+**Example:** The multiverse theory says that there isn't just one universe, but a vast ensemble of them. (ensemble of)
+
+## Bottleneck
+
+A problem that delays progress.
+
+**Example:** Is there any way of getting around this bureaucratic bottleneck?
+
+## Inevitable
+
+Certain to happen and unable to be avoided or prevented.
+
+**Example:** The accident was the inevitable consequence/result/outcome of carelessness.
