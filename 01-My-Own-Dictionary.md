@@ -4097,3 +4097,91 @@ Certain to happen and unable to be avoided or prevented.
 Someone in a high position, especially in business, who makes decisions and puts them into action.
 
 **Example:** She is now a senior executive, having worked her way up through the company.(senior executive)
+
+## Conglomerate
+
+A company that owns several smaller businesses whose products or services are usually very different.
+
+**Example:** a financial/industrial conglomerate
+
+## Pact
+
+A formal agreement between two people or groups of people.
+
+**Example:** The United States and Canada have signed a free-trade pact.(sign a pact)
+
+**Example:** We made a pact that we'd help one another through, no matter what. (make a pact)
+
+## Holy
+
+1. Related to a religion or a god.
+
+	**Example:** holy scriptures/rites
+
+2. Very religious or pure.
+	
+	**Example:** A holy person.
+
+## Scripture
+
+The holy writings of a religion.
+
+**Example:** The Hindu/Buddhist/Muslim scriptures.
+
+**Example:** According to Holy Scripture (= the Bible), God created the world in six days.
+
+## Religion
+
+1. The belief in and worship of a god or gods, or any such system of belief and worship.
+
+	**Example:** the Christian religion, the Muslim religion.
+
+2. An activity that someone is extremely enthusiastic about and does regularly.
+
+	**Example:** Football is a religion for these people.
+
+## Worship
+
+1. To have or show a strong feeling of respect and admiration for God or a god.
+
+	**Example:** On the island the people worshipped different gods.
+
+2. To go to a religious ceremony.
+
+	**Example:** They socialize together and worship in the same mosque.
+
+## Sacred
+
+Holy and deserving respect.
+
+**Example:** sacred writings/music
+
+**Example:** Art was sacred to her (= extremely important and deserving respect).
+
+## Rite 
+
+(a usually religious ceremony with) a set of fixed words and actions.
+
+**Example:** funeral/marriage/fertility rites
+
+**Example:** You have to go through an initiation rite before you become a full member.
+
+## Initiation
+
+An occasion when something starts.
+
+**Example:** Lawyers for the couple have announced the initiation of divorce proceedings.
+
+## Commit 
+
+To promise or give your loyalty, time, or money to a particular principle, person, or plan of action.
+
+**Example:** Once we have committed to this course of action there is no going back.
+
+## Form
+
+To begin to exist or to make something begin to exist.
+
+**Example:** A crowd formed around the accident.
+
+**Example** A solution began to form in her mind.
