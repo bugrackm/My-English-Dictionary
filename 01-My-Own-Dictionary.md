@@ -4091,3 +4091,9 @@ A problem that delays progress.
 Certain to happen and unable to be avoided or prevented.
 
 **Example:** The accident was the inevitable consequence/result/outcome of carelessness.
+
+## Executive
+
+Someone in a high position, especially in business, who makes decisions and puts them into action.
+
+**Example:** She is now a senior executive, having worked her way up through the company.(senior executive)
