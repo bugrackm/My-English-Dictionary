@@ -3703,7 +3703,7 @@ An idea or theory on which a statement or action is based.
 **Example:** They had started with the premise that all men are created equal.
 
 ## Deduce
-
+N
 To reach an answer or a decision by thinking carefully about the known facts.
 
 **Example:** The police have deduced that he must have left his apartment yesterday evening.
@@ -4185,3 +4185,33 @@ To begin to exist or to make something begin to exist.
 **Example:** A crowd formed around the accident.
 
 **Example** A solution began to form in her mind.
+
+## Elusive
+
+Difficult to describe, find, achieve, or remember.
+
+**Example:** Success, however, remained elusive for her. / elusive memories.
+
+## Clamp
+
+To fasten two things together, using a clamp.
+
+**Example:** Clamp the two pieces of wood together for 15 minutes.
+
+## Gullible
+
+Easily deceived or tricked, and too willing to believe everything that other people say.
+
+**Example:** There are any number of miracle cures on the market for people gullible enough to buy them.
+
+## Miracle
+
+An unusual and mysterious event that is thought to have been caused by a god because it does not follow the usual laws of nature.
+
+**Example:** Jesus Christ was said to have performed miracles like turning water into wine.
+
+## Intrigue
+
+To interest someone a lot, especially by being strange, unusual, or mysterious.
+
+**Example:** Throughout history, people have been intrigued by the question of whether there is intelligent life elsewhere in the universe.
